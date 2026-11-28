@@ -2,9 +2,10 @@ services:
   moviepilot:
     stdin_open: true
     tty: true
-    #image: ghcr.io/jxxghp/moviepilot:2.9.9
-    image: channinghe/moviepilot:dev@sha256:4379407cfa2f44bb88d299f47a9f4a11b1e5dcd9d552a2833bf4edcbdbce35b5
-    container_name: moviepilot-v2
+    stop_grace_period: 120s
+    image: ghcr.io/jxxghp/moviepilot:3.2.16
+    #image: channinghe/moviepilot:dev@sha256:4379407cfa2f44bb88d299f47a9f4a11b1e5dcd9d552a2833bf4edcbdbce35b5
+    container_name: moviepilot
     user: 0:${GID_NIXOS_RL}
     #network_mode: host
     networks:
