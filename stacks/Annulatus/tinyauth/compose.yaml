@@ -26,8 +26,8 @@ services:
       labelgate.tunnel.tinyauth.hostname: ${DOMAIN_TINYAUTH}
       labelgate.tunnel.tinyauth.service: http://traefik:808
     environment:
-      - APP_URL=${TINYAUTH_APP_URL}
-      - USERS=${TINYAUTH_USERS}
+      - TINYAUTH_APPURL=${TINYAUTH_APP_URL}
+      - TINYAUTH_AUTH_USERS=${TINYAUTH_USERS}
 networks:
   traefik_external_public_web:
     external: true
