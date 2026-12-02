@@ -1,6 +1,6 @@
 services:
   crowdsec-web-ui:
-    image: ghcr.io/theduffman85/crowdsec-web-ui:2026.11.12
+    image: ghcr.io/theduffman85/crowdsec-web-ui:2026.12.1@sha256:bcbbd25222c58ad11768c18c0f5b6da139ef60066916e5af243e983984d39436
     container_name: crowdsec-web-ui
     restart: unless-stopped
     # CONFIG_* values are parsed as YAML and override /app/data/config.yaml in memory.
