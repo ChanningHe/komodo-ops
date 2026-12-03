@@ -3,7 +3,7 @@ services:
     stdin_open: true
     tty: true
     stop_grace_period: 120s
-    image: ghcr.io/jxxghp/moviepilot:3.2.16
+    image: ghcr.io/jxxghp/moviepilot:3.3.0@sha256:2ff2f3ad091a9d55c8a6321a20316ace51749de5b460842de1f0d2c3b25221d9
     #image: channinghe/moviepilot:dev@sha256:4379407cfa2f44bb88d299f47a9f4a11b1e5dcd9d552a2833bf4edcbdbce35b5
     container_name: moviepilot
     user: 0:${GID_NIXOS_RL}
