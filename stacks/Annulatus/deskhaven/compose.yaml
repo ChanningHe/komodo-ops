@@ -10,7 +10,7 @@ x-hardening: &hardening
 services:
   deskhaven:
     <<: *hardening
-    image: ghcr.io/channinghe/deskhaven:0.2.0
+    image: ghcr.io/channinghe/deskhaven:0.2.0@sha256:280e827395a900649739c20df7727253366ef526892201721c5dca3acd7a0264
     container_name: deskhaven
     volumes:
       # Key pair, master key, SQLite database. Back it up.
@@ -78,7 +78,7 @@ services:
 
   relay:
     <<: *hardening
-    image: ghcr.io/channinghe/deskhaven-relay:0.2.0
+    image: ghcr.io/channinghe/deskhaven-relay:0.2.0@sha256:d091fe8289a4af726074c7ec800a4856c18d4f12b7a6a651b4c9d878b1159337
     container_name: deskhaven-relay
     environment:
       # deskhaven's public key (`deskhaven key show`); the relay only lets
