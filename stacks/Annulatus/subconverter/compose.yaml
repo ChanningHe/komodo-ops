@@ -1,6 +1,6 @@
 services:
   subweb-old:
-    image: careywong/subweb:latest@sha256:f2af5cf02988d8245db8f93eede71230c76c46eef9398901abb7e379ddd90cfa
+    image: careywong/subweb:latest@sha256:d1d7ab8176188a99ea7a420cb68e2ef11d24a746a4c5e15bc86befcd7686b240
     container_name: subweb-old
     ports:
       - "39430:80"
