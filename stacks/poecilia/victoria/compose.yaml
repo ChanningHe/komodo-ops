@@ -24,7 +24,7 @@ services:
       traefik.docker.network: traefik-poecilia_local_web
 
   vmalert-metrics:
-    image: victoriametrics/vmalert:v1.157.0@sha256:c550cfc345a1f3e130a3c78b3f5a910122448c66b3008d9a29eaa0559e9a23dd
+    image: victoriametrics/vmalert:v1.158.0@sha256:1c6ba1e3f3e627f8220f5e694ee15882958c0369b14bf2affc0d5058479950f1
     container_name: vmalert-metrics
     restart: always
     user: 5000:5000
@@ -49,7 +49,7 @@ services:
 
   # one vmalert per datasource (upstream recommendation): this one evaluates LogsQL against VictoriaLogs
   vmalert-logs:
-    image: victoriametrics/vmalert:v1.157.0@sha256:c550cfc345a1f3e130a3c78b3f5a910122448c66b3008d9a29eaa0559e9a23dd
+    image: victoriametrics/vmalert:v1.158.0@sha256:1c6ba1e3f3e627f8220f5e694ee15882958c0369b14bf2affc0d5058479950f1
     container_name: vmalert-logs
     restart: always
     user: 5000:5000
