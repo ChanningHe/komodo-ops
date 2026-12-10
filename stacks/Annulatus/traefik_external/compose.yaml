@@ -101,7 +101,7 @@ services:
         target: /etc/crowdsec/contexts/target_fqdn.yaml
 
   logrotate:
-    image: vegardit/traefik-logrotate:latest@sha256:f00a7600baf8b13db77888eb98a5f51eec8a0c42004ae49364b55ff1ea6a0bac
+    image: vegardit/traefik-logrotate:latest@sha256:de1761b8ae87a8c32fe74828af4c93937de77af52cec73a29f85c4214b1b3af7
     container_name: traefik-logrotate
     network_mode: none
     restart: unless-stopped
