@@ -1,6 +1,6 @@
 services:
   traefik-kop-local:
-    image: "ghcr.io/jittering/traefik-kop:0.21.0@sha256:ba7595e054e1d1831f17a3cd4e016e802ce9923a7f9843eb8f66dc5010469740"
+    image: "ghcr.io/jittering/traefik-kop:0.22.0@sha256:61233650809b2ff67dc883f145411a0ed0a9e382a6ce23135f383ddb65dec72c"
     #image: channinghe/traefik-kop:latest
     #image: ghcr.io/jittering/traefik-kop:0.17.1-next-21ade83-amd64
     restart: unless-stopped
