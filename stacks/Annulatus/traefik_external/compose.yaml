@@ -159,12 +159,15 @@ services:
   cloudflare_tunnel:
     image: cloudflare/cloudflared:2026.12.0@sha256:cfe98613e211b393c5dd7dfd7adc4d302a16d87d7601b5f193edf343cc1e0254
     restart: unless-stopped
-    command: tunnel run --token ${TRAEFIK_EX_CFTUNNEL_PUBLIC_TOKEN}
+    command: tunnel --no-autoupdate run --protocol http2
     #command: tunnel run --token ${TRAEFIK_EX_CFTUNNEL_PUBLIC_TOKEN} --protocol http2
     #command: tunnel run
     environment:
         #TUNNEL_METRICS: 0.0.0.0:20241
+        TUNNEL_TOKEN_FILE: /run/secrets/cf_tunnel_token
         TUNNEL_EDGE_IP_VERSION: auto
+    secrets:
+      - cf_tunnel_token
     networks:
       public_web:
         priority: 100
@@ -235,6 +238,10 @@ networks:
           gateway: ${LOCAL_V6_SVC}::1
           ip_range: ${LOCAL_V6_SVC}::7a4f:c2d8:0/120
   kop_net:
+
+secrets:
+  cf_tunnel_token:
+    environment: TRAEFIK_EX_CFTUNNEL_PUBLIC_TOKEN
 
 configs:
   logrotate_template:
