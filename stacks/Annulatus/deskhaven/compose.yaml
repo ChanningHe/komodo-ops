@@ -62,7 +62,7 @@ services:
       #
       traefik.http.routers.deskhaven-console.rule: Host(`${DOMAIN_DESKHAVEN}`)
       traefik.http.routers.deskhaven-console.entrypoints: https
-      traefik.http.routers.deskhaven-console.priority: 1
+      traefik.http.routers.deskhaven-console.priority: 10
       traefik.http.routers.deskhaven-console.middlewares: deskhaven-trusted
       traefik.http.routers.deskhaven-console.service: deskhaven-console
       #
