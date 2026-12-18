@@ -1,6 +1,6 @@
 services:
   forgejo-int:
-    image: codeberg.org/forgejo/forgejo:15.0.13@sha256:a05953aea0bb35ddd226309964ce06adf8d2eaba0efe31f3583a0c1eed483a48
+    image: codeberg.org/forgejo/forgejo:15.0.14@sha256:31491a3a1139d7622d27a3e942bab1d9c6ca590a63467da28a5472039043c2ca
     container_name: forgejo-int
     #user: 5000:5000 rootless only
     environment:
