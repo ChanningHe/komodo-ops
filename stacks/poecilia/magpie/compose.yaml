@@ -1,6 +1,6 @@
 services:
   magpie:
-    image: ghcr.io/yetone/magpie:0.1.2816@sha256:d9d64cc1977ac553fa5d00fb735b45bb44e900b6355922ab4765213f79ea834a
+    image: ghcr.io/yetone/magpie:0.1.6712@sha256:947827100b91bffc3bf4dfa2fcab8707bdcff70fd3756bad5857c816a4b6501f
     restart: unless-stopped
     ports:
       - "33430:33430"
